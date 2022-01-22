@@ -16,8 +16,15 @@ Dans cet univers il existe un panthéon de dieux qui, au-delà de représenter d
 
 Le monde est un monde de fantasy dans lequel le quotidien est parsemé de technologie par petite touches en tant qu'outil que améliore la vie des habitants, tout en respectant une bonne harmonie avec la nature. Il y a plusieurs dieux qui animent la vie quotidienne, notamment Hasa qui aide à l'amélioration de la vie sans couper les humains de la nature. 
 
-Yana trouve que la technologie affaibli les humain et donc veux enfermer Hasa dans une prison divine. Au début du jeu, un prêtre de Yana fait un rituel pour enfermer Hasa, et Yana le protège en bloquant les pouvoirs de Hasa.
+Hasa permet à ceux qui font partie de son temple de concevoir des objets technologique en leur révélant le fonctionnement des lois du monde ou en fournissant simplement des instruction pour faire les objets les plus avancés. Parmi ces objets avancés, il y a _l'implant de protection de l'esprit_ que tous les prêtres, prêtresses, moines et moniales reçoivent, et qui permet de rendre l'esprit du porteur inaccessible tant aux autres humains, qu'aux dieux ; même à Hasa. 
+
+Yana qui permet à la nature de se développer, notamment chez l'humain, trouve que la technologie affaibli les humain et donc a enfermé Hasa dans une prison divine depuis quelques années. Comme Hasa n'est plus là, le culte s'affaiblit est ses croyants s'amenuisent, croire en Hasa n'a plus vraiment de sens.
+
+Le personnage, Niso, est une moniale de Hasa depuis plus de vingt ans. Le déclin du culte dans lequel elle s'est investi, et donc de son dieu, la touche profondément et pour essayer de retrouver un sens à son existence elle part faire le pellerinage initiatique des prêtres, prêtresses, moines et moniales de Hasa.
+
+Ce pelerinage consiste à aller d'autel en autel, et à chaque autel faire un rituel durant lequel le pelerin désactive son _implant de protection de l'esprit_ pour montrer sa foi et sa valeur à Hasa.
+
+Hasa est capable de prendre le contrôle de l'esprit des humains non protégés par _l'implant de protection de l'esprit_.
 
 ## Le lieu où se déroule le jeu
 
-– Quelles sont les fins du dieu et pourquoi ce perso ?
