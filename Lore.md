@@ -16,7 +16,7 @@ Dans cet univers il existe un panthéon de dieux qui, au-delà de représenter d
 
 Le monde est un monde de fantasy dans lequel le quotidien est parsemé de technologie par petite touches en tant qu'outil que améliore la vie des habitants, tout en respectant une bonne harmonie avec la nature. Il y a plusieurs dieux qui animent la vie quotidienne, notamment Hasa qui aide à l'amélioration de la vie sans couper les humains de la nature. 
 
-Yana trouve que la technologie affaibli les humain et donc veux enfermer Hasa dans une prison divine. Au début du jeu, un prêtre de Yana fait un rituel pour enfermer Hasa, et Yana le protège en bloquant les pouvoirs de Hasa.  
+Yana trouve que la technologie affaibli les humain et donc veux enfermer Hasa dans une prison divine. Au début du jeu, un prêtre de Yana fait un rituel pour enfermer Hasa, et Yana le protège en bloquant les pouvoirs de Hasa.
 
 ## Le lieu où se déroule le jeu
 
