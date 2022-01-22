@@ -20,11 +20,12 @@ Hasa permet à ceux qui font partie de son temple de concevoir des objets techno
 
 Yana qui permet à la nature de se développer, notamment chez l'humain, trouve que la technologie affaibli les humain et donc a enfermé Hasa dans une prison divine depuis quelques années. Comme Hasa n'est plus là, le culte s'affaiblit est ses croyants s'amenuisent, croire en Hasa n'a plus vraiment de sens.
 
-Le personnage, Niso, est une moniale de Hasa depuis plus de vingt ans. Le déclin du culte dans lequel elle s'est investi, et donc de son dieu, la touche profondément et pour essayer de retrouver un sens à son existence elle part faire le pellerinage initiatique des prêtres, prêtresses, moines et moniales de Hasa.
+Le personnage, Niso, est une moniale de Hasa depuis plus de vingt ans. Le déclin du culte dans lequel elle s'est investi, et donc de son dieu, la touche profondément et pour essayer de retrouver un sens à son existence elle part faire le pèlerinage initiatique des prêtres, prêtresses, moines et moniales de Hasa.
 
-Ce pelerinage consiste à aller d'autel en autel, et à chaque autel faire un rituel durant lequel le pelerin désactive son _implant de protection de l'esprit_ pour montrer sa foi et sa valeur à Hasa.
+Ce pèlerinage consiste à aller d'autel en autel, et à chaque autel faire un rituel durant lequel le pèlerin désactive son _implant de protection de l'esprit_ pour montrer sa foi et sa valeur à Hasa.
 
 Hasa est capable de prendre le contrôle de l'esprit des humains non protégés par _l'implant de protection de l'esprit_.
 
 ## Le lieu où se déroule le jeu
 
+Le lieux où se passe le jeu est le pèlerinage initiatique, c'est un chemin en nature où des autels de Hasa sont répartis. On y trouve aussi des petits cairns fait par d'anciens pèlerins qui servent de relais de diffusion d'information pour leur créateurs.
