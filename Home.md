@@ -1,2 +1,2 @@
 # De la doc !
-* [Lore]
+* [[Lore]]
