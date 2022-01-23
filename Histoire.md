@@ -4,10 +4,15 @@
   * [Scène 1 : La foi et les Dieux](#scène-1--la-foi-et-les-dieux)
   * [Scène 2 : Le pèlerin](#scène-2--le-pèlerin)
   * [Scène 3 : Premier rituel](#scène-3--premier-rituel)
+* [Acte 2 : Persévérer ](#acte-2--persévérer)
+  * [Scène 1 : Conséquences](#scène-1--conséquences)
+  * [Scène 2 : Second rituel](#scène-2--second-rituel)
 
-# Acte 1 : Un dernier regard en arrière
+***
 
-## Scène 1 : La foi et les Dieux
+## Acte 1 : Un dernier regard en arrière
+
+### Scène 1 : La foi et les Dieux
 
 _(En vue dieu centrée sur le premier autel.)_
 
@@ -56,7 +61,7 @@ Mais… Qu'est-ce que…
 La force de la foi, mon frère, ne réserve pas ses bénéfices aux humains.  
 Finalement sommes nous tant opposé à eux ?
 
-## Scène 2 : Le pèlerin
+### Scène 2 : Le pèlerin
 
 _(Zoom vers la vue personnage, Niso au centre de la caméra.)_
 
@@ -69,7 +74,7 @@ Même si tu nous as abandonné…
 
 _(Passage en jeu en mode personnage)_
 
-## Scène 3 : Premier rituel
+### Scène 3 : Premier rituel
 
 _(En vue personnage. Niso au centre de la caméra exécute le rituel)_
 
@@ -99,9 +104,6 @@ Réactive vite ton implant et continue le pèlerinage c'est très important !
 **Niso :**  
 Ha… Hasa ? C'est… c'est vous ?
 
-**Hasa :**  
-Oui, c'est moi ! Réactive l'implant, moniale !
-
 _(L'implant se réactive)_
 
 **Niso :**  
@@ -112,3 +114,54 @@ Je ne vous décevrai pas !
 Moi, Niso, Haute-moniale de Hasa, jure de mener ce pèlerinage jusqu'au bout !
 
 _(Transition vers niveau suivant)_
+
+
+## Acte 2 : Persévérer 
+
+### Scène 1 : Conséquences
+_(En vue dieu, Niso arrive lentement au début du niveau)_
+
+**Hasa :**  
+Alors frère, mon attente et mes espoirs te semblent toujours aussi risibles ?
+
+**Yana :**  
+Je reconnais que ton temple a de la ressource pour trouver des fidèle aussi dévoués.  
+Mais crois-tu que cette moniale est sortie indemne de ma possession ?
+
+_(Zoom en vue personnage)_
+
+**Niso :**  
+Cette partie du pèlerinage… elle paraissait bien moins difficile dans mes souvenirs…
+D'un autre côté, mon corps me faisait moins souffrir, il n'avait pas été possédé par Yana à cette époque…  
+…  
+Allez Niso ! Ton dieu te regarde !
+
+_(Jeu en mode personnage)_
+
+### Scène 2 : Second rituel
+
+_(En vue personnage. Niso au centre de la caméra exécute le rituel)_
+
+**Niso :**  
+Ô grand Hasa, toi qui nous guide vers la compréhension de la Nature, j'abaisse le voile qui te cache mon esprit.  
+Ô grand Hasa, vois en moi, vois ma foi !
+
+_(Passage en jeu en mode dieu)_
+
+_(Une fois en zone sûre, zoom sur Niso en mode personnage)_
+
+**Niso :**  
+C'est… trop… atroce…  
+Je ne pourrai… jamais…  
+Jamais… y arriver…
+
+**Hasa :**  
+Garde la foi, Niso, je veille sur toi !
+Protège à nouveau ton esprit…
+
+_(L'implant se réactive)_
+
+**Niso :**  
+Pour vous… Hasa…  
+
+_(Niso avance lentement. Transition vers niveau suivant)_
