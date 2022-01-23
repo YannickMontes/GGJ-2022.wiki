@@ -11,7 +11,7 @@
 
 # Acte 1 : Un dernier regard en arrière
 
-## Scène 1 : La foi et les Dieux
+## Scène 1 : Les Dieux et la foi
 
 _(En vue dieu centrée sur le premier autel.)_
 
@@ -44,7 +44,7 @@ N'est-ce pas toi, mon frère, qui blâmait les technologies, celles je permet au
 Cet implant les prémunis de nos intrusions à nous les Dieux, n'est-ce pas une force ?
 
 **Yana :** _**(ton neutre, légèrement énervé)**_  
-Une force contre-nature mon frère !  
+Une force contre-nature, Hasa !  
 Le genre de force qui les aliènes de leur plein potentiel et dont il faut les sauver !  
 Mais je ne m'attends pas à ce que… _**(ton neutre, légèrement méprisant)**_  
 
@@ -164,3 +164,113 @@ _(L'implant se réactive)_
 Pour vous… Hasa…  
 
 _(Niso avance lentement. Transition vers niveau suivant)_
+
+
+# Acte 3 : Contempler la nouvelle aube
+
+## Scène 1 : Les humains et la foi
+
+_(En vue dieu, Niso arrive lentement et courbée au début du niveau)_
+
+**Yana :** _**(ton neutre, un peu triste, un peu fataliste)**_  
+Ta protégée ne tient plus debout…  
+Elle ne te délivrera pas…  
+Sans quoi elle mourra…
+
+**Hasa :** _**(ton neutre, un peu résolu)**_  
+Je le sais… et elle le sait aussi…  
+Mais la foi, mon frère, la sienne comme la mienne, nous lie et nous permet de voir au delà.  
+J'ai foi en toi, frère… et j'espère que tu arrivera à te rendre compte que je transmet cette foi à mes fidèles.
+
+_(Zoom en vue personnage)_
+
+**Niso :** _**(ton de quelqu'un qui souffre beaucoup, mais apaisé)**_  
+C'est un beau jour…  
+Un beau jour… pour mourir…  
+…  
+Hasa… donnes-moi la force… _**(ton de quelqu'un qui souffre beaucoup, mais solennel)**_  
+Yana… accueille moi… à tes côtés… dans l'oubli du grand tout _**(ton de quelqu'un qui souffre beaucoup, mais solennel)**_…
+
+_(Jeu en mode personnage)_
+
+## Scène 2 : Dernier rituel
+
+_(En vue personnage. Niso au centre de la caméra exécute le rituel)_
+
+**Niso :** _**(ton de quelqu'un qui souffre beaucoup, mais solennel)**_  
+Ô grand Hasa, toi qui nous enseigne le respect de la Nature, j'abaisse le voile qui te cache mon esprit.  
+Ô grand Hasa, vois en moi, vois ma foi !
+
+_(Passage en jeu en mode dieu)_
+
+_(Une fois en zone sûre, zoom sur Niso en mode personnage. Elle est à terre)_
+
+**Yana :** _**(ton un peu triste)**_  
+Bravo, tu es libre. Cette humaine va mourir, mais tu es libre.
+
+**Hasa :** _**(ton fataliste, un peu donneur de leçon)**_  
+Tu serait le seul artisan de sa mort, Yana.  
+Certes, elle a poursuivi le pèlerinage à ma demande et parce qu'elle avait foi en moi.  
+Mais aussi parce qu'elle avait foi en toi, en la bienveillance de la Nature.
+
+**Yana :** _**(ton un peu surpris)**_  
+Mais pourquoi penserait-elle ainsi la Nature alors même qu'elle est sous ta coupe ?
+
+**Hasa :** _**(ton un peu méprisant, un peu donneur de leçon)**_  
+N'as-tu vraiment pas écouté ses prières aux autels ?  
+Je j'aide mes fidèles à te comprendre frère, à comprendre la Nature.  
+Cette Nature avec laquelle je leur demande de s'accorder.  
+Cette Nature que je leur demande de respecter.
+
+**Yana :** _**(ton un peu pris en faute)**_  
+Mais…
+
+**Hasa :** _**(ton sûr, donneur de leçon)**_  
+Je connais le danger de la Technologie, il est dans mon essence de tout connaitre d'elle.  
+Ses bienfait, comme ses travers.  
+Et je n'ai aucune raison de te nuire, Yana, les humains sont plus fort quand nous coexistons.  
+Nous sommes plus forts quand nous coexistons… _**(ton conciliant)**_
+
+**Yana :**  
+…
+
+**Hasa :** _**(ton un peu donneur de leçon)**_  
+Vas tu laisser une moine qui a tout donné pour nous voir à nouveau collaborer, frère ?
+
+**Yana :** _**(ton résolu)**_  
+…  
+Non !  
+Tu as raison, Hasa, mon frère !
+
+_(Niso s'élève légèrement. Flash blanc doux. Niso est remise sur pieds)_
+
+**Niso :** _**(ton surpris)**_  
+J'ai… j'ai survécu ?
+
+**Hasa :** _**(ton neutre, un peu joyeux)**_  
+Oui. Mon frère Yana a corrigé son erreur.
+
+**Niso :** _**(ton un peu suppliant)**_  
+Ô grand Hasa, pourquoi nous aviez vous quitté ?
+
+**Hasa :** _**(ton reconnaissant)**_  
+Je ne vous ai jamais quitté.  
+Mon frère m'a enfermé, et ton intervention m'a rendu assez de force pour me libérer.  
+Je te dois énormément, Niso.
+
+**Yana** _**(ton reconnaissant)**_  
+Et moi aussi…  
+Tu as réussi à m'ouvrir les yeux, à me ramener sur la voie qui est la mienne.  
+
+**Hasa :** _**(ton neutre, un peu joyeux)**_  
+D'après ce que j'ai compris, mon temple à perdu en importance, il va lui falloir une nouvelle haute prêtresse.
+
+**Yana :**  
+Mon temple s'est égaré depuis trop longtemps. _**(ton un peu honteux)**_  
+Il lui faut une nouvelle personne à sa tête, une personne qui connait bien le domaine de mon frère, les secrets de la Technologie. _**(ton neutre, un peu joyeux)**_
+
+**Niso :** _**(ton impressionné, pris au dépourvu)**_  
+Seigneurs, je ne sais quoi vous dire…
+
+**Yama :** _**(ton reconnaissant, un peu joyeux)**_  
+Alors ne dit rien, et deviens la première haute prêtresse des temples jumelés de la Nature et de la Technologie.
