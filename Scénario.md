@@ -1,11 +1,14 @@
 # Table des matières
 * [Acte 1 : Un dernier regard en arrière](#acte-1--un-dernier-regard-en-arrière)
-  * [Scène 1 : La foi et les Dieux](#scène-1--la-foi-et-les-dieux)
+  * [Scène 1 : Les Dieux et la foi](#scène-1--les-dieux-et-la-foi)
   * [Scène 2 : Le pèlerin](#scène-2--le-pèlerin)
   * [Scène 3 : Premier rituel](#scène-3--premier-rituel)
-* [Acte 2 : Persévérer ](#acte-2--persévérer)
+* [Acte 2 : Garder les yeux sur l'horizon](#acte-2--garder-les-yeux-sur-lhorizon)
   * [Scène 1 : Conséquences](#scène-1--conséquences)
   * [Scène 2 : Second rituel](#scène-2--second-rituel)
+* [Acte 3 : Contempler la nouvelle aube](#acte-3--contempler-la-nouvelle-aube)
+  * [Scène 1 : Les humains et la foi](#scène-1--les-humains-et-la-foi)
+  * [Scène 2 : Dernier rituel](#scène-2--dernier-rituel)
 
 ***
 
