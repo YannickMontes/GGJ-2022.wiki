@@ -1,3 +1,3 @@
 # De la doc !
 * [[Lore]]
-* [[Histoire]]
+* [[Scénario]]
