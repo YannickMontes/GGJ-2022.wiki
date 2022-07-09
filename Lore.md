@@ -24,7 +24,7 @@ Le personnage, Niso, est une moniale de Hasa depuis plus de vingt ans. Le décli
 
 Ce pèlerinage consiste à aller d'autel en autel, et à chaque autel faire un rituel durant lequel le pèlerin désactive son _implant de protection de l'esprit_ pour montrer sa foi et sa valeur à Hasa.
 
-Hasa est capable de prendre le contrôle de l'esprit des humains non protégés par _l'implant de protection de l'esprit_.
+Yana est capable de prendre le contrôle de l'esprit des humains non protégés par _l'implant de protection de l'esprit_.
 
 ## Le lieu où se déroule le jeu
 
